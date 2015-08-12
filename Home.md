@@ -3,8 +3,8 @@
 This project is an accordian plugin used by TSC on the category and product results pages.
 Unfortunately it expects a specific dom layout to work but I will be working to make it more flexible in the future.
 
-****Eg.
-```    <h2 acccordian="true">click me <h2>  
+****Eg.  
+```    <h2 acccordian="true">click me </h2>  
     <ul class="showme">  
 
     <li>content to show/hide</li>  
