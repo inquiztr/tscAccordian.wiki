@@ -13,5 +13,7 @@ Unfortunately it expects a specific dom layout to work but I will be working to 
 ```
 
 ****Usage:
-```    $(".LeftColumn").tscAccordian({})```
+```javascript
+    $(".LeftColumn").tscAccordian({})  
+```
 
