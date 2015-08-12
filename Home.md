@@ -4,11 +4,11 @@ This project is an accordian plugin used by TSC on the category and product resu
 Unfortunately it expects a specific dom layout to work but I will be working to make it more flexible in the future.
 
 ****Eg.
-`    <h2 acccordian="true">click me <h2>`
-`    <ul class="showme">`
-  `     <li>content to show/hide</li>`
-  `    <li>content to show/hide</li>`
-`    </ul>`
+    <h2 acccordian="true">click me <h2>
+    <ul class="showme">
+    <li>content to show/hide</li>
+    <li>content to show/hide</li>
+    </ul>
 
 ****Usage:
 `    $(".LeftColumn").tscAccordian({})`
